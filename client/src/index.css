@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@theme { --color-roast:#3b2418; --color-caramel:#96592b; --color-beige:#e8d9c3; --color-cream:#fbf7f0;
+  --font-display:"Fraunces",serif; --font-sans:"Figtree",sans-serif; }
+body { @apply bg-cream text-roast font-sans; }
+h1,h2,h3 { @apply font-display; }
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-full bg-roast px-5 py-2.5 font-semibold text-cream hover:bg-caramel disabled:opacity-40 disabled:pointer-events-none; }
+.field { @apply w-full rounded-xl border border-beige bg-white px-4 py-3; }
